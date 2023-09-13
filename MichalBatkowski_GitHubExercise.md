@@ -1,5 +1,8 @@
-# 2.1 a
---- 
-*A great milestone regarding the extent history of AI would be the design of analytical engine, designed by Charles Babbage and later developed by Ada Lovelace. The machine was designed as a steam powered computational engine in the mid-19th century, which was much before any electrical based computing machines. The idea behind it’s design was to develop a machine, which could receive some sort of an input (in it’s case, special cards with holes representing digits) and run calculations, but what’s important, is that with the time of running it would readjust it’s operations, based on the current values calculated. At the time this was a new concept, and would later inspire scientists such as Alan Turing. For that reason, the paper wrote by Ada Lovelace which described the computations in the form of a table (today known as a execution trace), is by some called the first “computer program”.*
+## Homework exercise for feedback:
+---
+Types of Chatbots:
+Rule-based: It is a very simple chatbot which has predefined inputs, and accordingly predefined outputs, and using the specific rules in the form of decision trees it responds. The advantage is that it is so simple that it only needs to store the data of predefined inputs and outputs, as well as their relationships, however due to that the chatbot is extremely primitive.
 
-Test edit of the Markdown file, to create a commit!
+Retrieval-based: It also has a data base of predefined answers, however it accepts and analyses different queries, which means that the responses are chosen based on machine learning algorithms rather than basic binary rules. The advantage of that is that responses can be matched up much more eloquently, while still having reliable responses which are predefined, however in some cases the predefined answers are a disadvantage as they limit the possibilities when it comes to what the chatbot can discuss. 
+
+Generative: It is the most complex chatbot as it is based on deep learning protocols, which essentially mean that there are no boundaries when it comes to the responses of these chatbots, which is an advantage. On the other hand because of the lack of predefined and reliable responses, in many cases if the neural network isn’t familiar with a topic, a very inadequate response can be generated which simply isn’t satisfactory for the chat. On top of that it is very costly and complicated to properly operate with data, teach an algorithm with it, and later store it.
